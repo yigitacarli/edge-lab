@@ -4,7 +4,7 @@ Galaxy S25 Edge için tek deklanşörlü bir Android kamera uygulaması. Amaç, 
 
 **0.4 · Deneysel** · Java 8 kaynak kodu · Camera2 · Android 15 ve üzeri · Samsung SM-S937B üzerinde denendi.
 
-[Proje durumu](docs/STATUS.md) · [Derleme ve test](docs/DEVELOPMENT.md) · [Ölçümler](docs/measurements.md) · [Sürüm geçmişi](CHANGELOG.md)
+[Proje durumu](docs/STATUS.md) · [Yol haritası](docs/ROADMAP.md) · [Tasarım](docs/DESIGN.md) · [Derleme ve test](docs/DEVELOPMENT.md) · [Ölçümler](docs/measurements.md) · [Sürüm geçmişi](CHANGELOG.md)
 
 ## Kullanım
 

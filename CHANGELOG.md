@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## Yayınlanmamış · Belgeler
+- 0.5–1.0 yol haritası, iOS 18 referanslı arayüz kararları, animasyonlar ve kapsam dışı özellikler belgelendi. Uygulama 0.4 sürümünde kaldı.
+
 ## 0.4 · 13 Aralık 2026
 - Tek Fotoğraf modu ve sahneye göre otomatik çekim. Hareket, ışık, odak ve tekrar çekim zamanı birlikte değerlendiriliyor.
 - 11 karar testi eklendi. Sabit loş sahnelerdeki parlaklık farkı araştırılıyor.
